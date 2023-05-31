@@ -8,8 +8,7 @@ The extension sends the image you select during a search to the requested servic
 - [Yandex.Images](https://yandex.com/images/)
 - [Baidu Image Search](https://image.baidu.com)
 - [Sogou Images](https://pic.sogou.com)
-- [Qihoo 360 Images](https://st.so.com)
-- [Mail.ru Image Search](https://go.mail.ru/search_images)
+- [360 Search](https://st.so.com)
 - [Getty Images](https://www.gettyimages.com)
 - [iStock](https://www.istockphoto.com)
 - [Shutterstock](https://www.shutterstock.com)
@@ -43,5 +42,6 @@ The extension sends the image you select during a search to the requested servic
 - [Ascii2d](https://ascii2d.net)
 - [SHEIN](https://www.shein.com)
 - [LykDat](https://lykdat.com)
+- [Lexica](https://lexica.art)
 
 The project is not affiliated with the supported services. Consult the privacy policies of the respective services to learn more about how your data is handled.
