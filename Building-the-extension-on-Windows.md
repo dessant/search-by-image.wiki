@@ -1,10 +1,10 @@
-This guide has been tested on Windows 10 Pro 64-bit, version 21H2,
+This guide has been tested on Windows 10 Pro 64-bit, version 22H2,
 with Command Prompt and PowerShell.
 
 ## Preparing the Environment
 
 The build dependencies can be installed with winget, follow
-[this](https://docs.microsoft.com/en-us/windows/package-manager/winget/)
+[this](https://learn.microsoft.com/en-us/windows/package-manager/winget/)
 guide to set it up. Alternatively, download and install
 the listed dependencies from their official sources.
 
@@ -12,8 +12,8 @@ Open the console as the current user, install
 Git and Node.js with winget.
 
 ```shell
-winget install -e -s winget --id Git.Git --version 2.36.1
-winget install -e -s winget --id OpenJS.NodeJS.LTS --version 16.15.0
+winget install -e -s winget --id Git.Git
+winget install -e -s winget --id OpenJS.NodeJS.LTS --version 18.16.0
 ```
 
 Close and reopen the console as the current user,
