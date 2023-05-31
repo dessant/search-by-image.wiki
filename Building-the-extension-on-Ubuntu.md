@@ -10,7 +10,7 @@ Open the console, install Git and nvm.
 ```shell
 sudo apt update && sudo apt install -y build-essential git
 
-wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash
+wget -qO- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
 source ~/.bashrc
 ```
 
@@ -25,7 +25,7 @@ git --version && nvm --version
 The build process consists of cloning the repository,
 installing the dependencies, and building the extension.
 
-Open the console, build the extension for the intended browsers.
+Open the console, build the extension for the intended browser.
 
 ```shell
 # clone repository (replace <version>)
