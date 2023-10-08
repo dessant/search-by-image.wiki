@@ -21,6 +21,7 @@ Search by Image supports a diverse set of reverse image search engines, which ca
 - [Pond5](https://www.pond5.com)
 - [PIXTA](https://www.pixtastock.com)
 - [Unsplash](https://unsplash.com)
+- [Freepik](https://www.freepik.com)
 - [IKEA](https://www.ikea.com)
 - [Wildberries](https://www.wildberries.ru)
 - [eSearch plus](https://euipo.europa.eu/eSearch/)
