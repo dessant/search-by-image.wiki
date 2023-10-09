@@ -20,7 +20,6 @@ The extension sends the image you select during a search to the requested servic
 - [Stocksy United](https://www.stocksy.com)
 - [Pond5](https://www.pond5.com)
 - [PIXTA](https://www.pixtastock.com)
-- [Unsplash](https://unsplash.com)
 - [Freepik](https://www.freepik.com)
 - [IKEA](https://www.ikea.com)
 - [Wildberries](https://www.wildberries.ru)
