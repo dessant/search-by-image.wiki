@@ -21,6 +21,7 @@ The extension sends the image you select during a search to the requested servic
 - [Pond5](https://www.pond5.com)
 - [PIXTA](https://www.pixtastock.com)
 - [Freepik](https://www.freepik.com)
+- [Icons8](https://icons8.com)
 - [IKEA](https://www.ikea.com)
 - [Wildberries](https://www.wildberries.ru)
 - [eSearch plus](https://euipo.europa.eu/eSearch/)
