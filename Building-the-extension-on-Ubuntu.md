@@ -32,7 +32,7 @@ Open the console, build the extension for the intended browser.
 git clone --depth 1 --branch v<version> https://github.com/dessant/search-by-image.git
 cd search-by-image
 
-# install correct Node.js version specified in .nvmrc
+# install Node.js version specified in .nvmrc
 nvm install
 
 # install dependencies
