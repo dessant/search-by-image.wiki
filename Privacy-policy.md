@@ -43,9 +43,5 @@ The extension sends the image you select during a search to the requested servic
 - [SHEIN](https://www.shein.com)
 - [LykDat](https://lykdat.com)
 - [Lexica](https://lexica.art)
-- [Have I Been Trained?](https://haveibeentrained.com)
-- [Enterpix](https://www.enterpix.app)
-- [Immerse](https://immerse.zone)
-- [Clip Retrieval](https://knn.laion.ai)
 
 The project is not affiliated with the supported services. Consult the privacy policies of the respective services to learn more about how your data is handled.
