@@ -43,7 +43,3 @@ Search by Image supports a diverse set of reverse image search engines, which ca
 - [SHEIN](https://www.shein.com)
 - [LykDat](https://lykdat.com)
 - [Lexica](https://lexica.art)
-- [Have I Been Trained?](https://haveibeentrained.com)
-- [Enterpix](https://www.enterpix.app)
-- [Immerse](https://immerse.zone)
-- [Clip Retrieval](https://knn.laion.ai)
