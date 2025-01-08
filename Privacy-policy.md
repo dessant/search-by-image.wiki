@@ -3,6 +3,7 @@ The developer does not collect any personal data from this extension.
 The extension sends the image you select during a search to the requested service. The following services are supported:
 
 - [Google Lens](https://lens.google/)
+- [Lenso.ai](https://lenso.ai/)
 - [Bing Images](https://www.bing.com/images/)
 - [Yandex.Images](https://yandex.com/images/)
 - [Baidu Image Search](https://image.baidu.com)
