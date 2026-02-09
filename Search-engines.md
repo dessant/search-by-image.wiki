@@ -1,6 +1,6 @@
-The developer does not collect any personal data from this extension.
+Search by Image supports a diverse set of reverse image search engines, which can be toggled and reordered from the extension's options.
 
-The extension sends the image you select during a search to the requested service. The following services are supported:
+#### Search engines
 
 - [Google Lens](https://lens.google/)
 - [Lenso.ai](https://lenso.ai/)
@@ -46,5 +46,3 @@ The extension sends the image you select during a search to the requested servic
 - [SHEIN](https://www.shein.com)
 - [LykDat](https://lykdat.com)
 - [Lexica](https://lexica.art)
-
-The project is not affiliated with the supported services. Consult the privacy policies of the respective services to learn more about how your data is handled.
