@@ -1,6 +1,6 @@
-Search by Image supports a diverse set of reverse image search engines, which can be toggled and reordered from the extension's options.
+The developer does not collect any personal data from this extension.
 
-#### Search engines
+The extension sends the image you select during a search to the requested service. The following services are supported:
 
 - [Google Lens](https://lens.google/)
 - [Lenso.ai](https://lenso.ai/)
@@ -9,6 +9,7 @@ Search by Image supports a diverse set of reverse image search engines, which ca
 - [Baidu Image Search](https://image.baidu.com)
 - [Sogou Images](https://pic.sogou.com)
 - [360 Search](https://st.so.com)
+- [Kagi Search](https://kagi.com)
 - [Getty Images](https://www.gettyimages.com)
 - [iStock](https://www.istockphoto.com)
 - [Shutterstock](https://www.shutterstock.com)
@@ -21,12 +22,14 @@ Search by Image supports a diverse set of reverse image search engines, which ca
 - [Pond5](https://www.pond5.com)
 - [PIXTA](https://www.pixtastock.com)
 - [Freepik](https://www.freepik.com)
+- [Unsplash](https://unsplash.com)
+- [VCG](https://www.vcg.com)
 - [Icons8](https://icons8.com)
 - [IKEA](https://www.ikea.com)
 - [Wildberries](https://www.wildberries.ru)
 - [eSearch plus](https://euipo.europa.eu/eSearch/)
 - [TMview](https://www.tmdn.org/tmview/beta/#/tmview)
-- [Global Brand Database](https://www3.wipo.int/branddb/en/)
+- [Global Brand Database](https://branddb.wipo.int/en/)
 - [Madrid Monitor](https://www3.wipo.int/madrid/monitor/en/)
 - [Australian Trade Mark Search](https://search.ipaustralia.gov.au/trademarks/search/advanced)
 - [Australian Design Search](https://search.ipaustralia.gov.au/designs/search/advanced)
@@ -35,7 +38,6 @@ Search by Image supports a diverse set of reverse image search engines, which ca
 - [Pinterest](https://www.pinterest.com)
 - [TinEye Reverse Image Search](https://www.tineye.com)
 - [PimEyes](https://pimeyes.com/en/)
-- [Karma Decay](http://karmadecay.com)
 - [Reddit Repost Sleuth](https://www.repostsleuth.com)
 - [trace.moe (WhatAnime)](https://trace.moe)
 - [SauceNAO](https://saucenao.com)
@@ -44,3 +46,5 @@ Search by Image supports a diverse set of reverse image search engines, which ca
 - [SHEIN](https://www.shein.com)
 - [LykDat](https://lykdat.com)
 - [Lexica](https://lexica.art)
+
+The project is not affiliated with the supported services. Consult the privacy policies of the respective services to learn more about how your data is handled.
