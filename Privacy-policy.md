@@ -1,48 +1,5 @@
 The developer does not collect any personal data from this extension.
 
-The extension sends the image you select during a search to the requested service. The following services are supported:
-
-- [Google Lens](https://lens.google/)
-- [Lenso.ai](https://lenso.ai/)
-- [Bing Images](https://www.bing.com/images/)
-- [Yandex.Images](https://yandex.com/images/)
-- [Baidu Image Search](https://image.baidu.com)
-- [Sogou Images](https://pic.sogou.com)
-- [360 Search](https://st.so.com)
-- [Getty Images](https://www.gettyimages.com)
-- [iStock](https://www.istockphoto.com)
-- [Shutterstock](https://www.shutterstock.com)
-- [Adobe Stock](https://stock.adobe.com)
-- [Depositphotos](https://depositphotos.com)
-- [Dreamstime](https://www.dreamstime.com)
-- [Alamy](https://www.alamy.com)
-- [123RF](https://www.123rf.com)
-- [Stocksy United](https://www.stocksy.com)
-- [Pond5](https://www.pond5.com)
-- [PIXTA](https://www.pixtastock.com)
-- [Freepik](https://www.freepik.com)
-- [Icons8](https://icons8.com)
-- [IKEA](https://www.ikea.com)
-- [Wildberries](https://www.wildberries.ru)
-- [eSearch plus](https://euipo.europa.eu/eSearch/)
-- [TMview](https://www.tmdn.org/tmview/beta/#/tmview)
-- [Global Brand Database](https://www3.wipo.int/branddb/en/)
-- [Madrid Monitor](https://www3.wipo.int/madrid/monitor/en/)
-- [Australian Trade Mark Search](https://search.ipaustralia.gov.au/trademarks/search/advanced)
-- [Australian Design Search](https://search.ipaustralia.gov.au/designs/search/advanced)
-- [IPONZ Trade Mark Check](https://app.iponz.govt.nz/app/TradeMarkCheck)
-- [Graphic Image Park](https://www.graphic-image.inpit.go.jp/)
-- [Pinterest](https://www.pinterest.com)
-- [TinEye Reverse Image Search](https://www.tineye.com)
-- [PimEyes](https://pimeyes.com/en/)
-- [Karma Decay](http://karmadecay.com)
-- [Reddit Repost Sleuth](https://www.repostsleuth.com)
-- [trace.moe (WhatAnime)](https://trace.moe)
-- [SauceNAO](https://saucenao.com)
-- [IQDB](https://iqdb.org)
-- [Ascii2d](https://ascii2d.net)
-- [SHEIN](https://www.shein.com)
-- [LykDat](https://lykdat.com)
-- [Lexica](https://lexica.art)
-
-The project is not affiliated with the supported services. Consult the privacy policies of the respective services to learn more about how your data is handled.
+The extension sends the image you select during a search to the requested
+service. Learn more about the available services in the
+[docs](https://github.com/dessant/search-by-image/wiki/Search-engines).
